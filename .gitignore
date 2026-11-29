@@ -1,0 +1,13 @@
+# Data (not committed)
+data/retail.db
+data/raw/
+data/processed/
+*.csv
+
+# Environments and caches
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store

@@ -1,0 +1,129 @@
+{
+  "name": "Olist portfolio",
+  "dataColors": [
+    "#2F6DB5",
+    "#E66C37",
+    "#9AA7B8",
+    "#2A9D8F",
+    "#8E6BBF",
+    "#E9C46A",
+    "#264653",
+    "#B5651D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#2F6DB5",
+  "good": "#2F6DB5",
+  "neutral": "#9AA7B8",
+  "bad": "#E66C37",
+  "maximum": "#2F6DB5",
+  "center": "#9EC1EA",
+  "minimum": "#EAF1FB",
+  "textClasses": {
+    "callout": {
+      "fontSize": 60,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2937"
+    },
+    "title": {
+      "fontSize": 20,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2937"
+    },
+    "header": {
+      "fontSize": 16,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2937"
+    },
+    "label": {
+      "fontSize": 16,
+      "fontFace": "Segoe UI",
+      "color": "#4B5563"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontSize": 20,
+            "fontFamily": "Segoe UI Semibold",
+            "fontColor": {
+              "solid": {
+                "color": "#1F2937"
+              }
+            },
+            "alignment": "left"
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E5E7EB"
+              }
+            },
+            "radius": 6
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontSize": 16,
+            "labelColor": {
+              "solid": {
+                "color": "#4B5563"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "fontSize": 16,
+            "labelColor": {
+              "solid": {
+                "color": "#4B5563"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#EEF0F3"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "fontSize": 16
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3F4F6"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
